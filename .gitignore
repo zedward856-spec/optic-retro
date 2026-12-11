@@ -1,0 +1,6 @@
+/build/
+/engine/
+/design/
+/PLAN.md
+__pycache__/
+*.pyc

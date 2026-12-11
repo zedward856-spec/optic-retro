@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Optic Retro
+Comment=Retro consoles: play your games, get free ones online
+Exec=/usr/lib/optic-retro/optic-retro-run
+Icon=/usr/lib/optic-retro/optic-retro.png
+Terminal=false
+Type=Application
+Categories=Game;

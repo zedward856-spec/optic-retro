@@ -1,0 +1,86 @@
+# id	name	folder	tier	playlist (thumbnail set + icon)	core	extensions (- = needs no game file)
+gb	Game Boy	Handhelds	Full speed	Nintendo - Game Boy	gambatte	gb,dmg,sgb
+gbc	Game Boy Color	Handhelds	Full speed	Nintendo - Game Boy Color	gambatte	gbc,cgb,gb
+gba	Game Boy Advance	Handhelds	Full speed	Nintendo - Game Boy Advance	mgba	gba
+gg	Game Gear	Handhelds	Full speed	Sega - Game Gear	genesis_plus_gx	gg
+lynx	Lynx	Handhelds	Full speed	Atari - Lynx	handy	lnx,o
+ngp	Neo Geo Pocket	Handhelds	Full speed	SNK - Neo Geo Pocket	mednafen_ngp	ngp
+ngpc	Neo Geo Pocket Color	Handhelds	Full speed	SNK - Neo Geo Pocket Color	mednafen_ngp	ngc,ngp
+ws	WonderSwan	Handhelds	Full speed	Bandai - WonderSwan	mednafen_wswan	ws
+wsc	WonderSwan Color	Handhelds	Full speed	Bandai - WonderSwan Color	mednafen_wswan	wsc,ws
+vb	Virtual Boy	Handhelds	Full speed	Nintendo - Virtual Boy	mednafen_vb	vb,vboy
+pokemini	Pokémon Mini	Handhelds	Full speed	Nintendo - Pokemon Mini	pokemini	min
+gw	Game & Watch	Handhelds	Full speed	Nintendo - Game & Watch	gw	mgw
+sv	Watara Supervision	Handhelds	Full speed	Watara - Supervision	potator	sv,bin
+megaduck	Mega Duck	Handhelds	Full speed	Mega Duck	sameduck	bin
+psp	PSP	Handhelds	Some games	Sony - PlayStation Portable	ppsspp	iso,cso,pbp
+nds	Nintendo DS	Handhelds	Some games	Nintendo - Nintendo DS	melonds	nds
+a26	Atari 2600	Consoles	Full speed	Atari - 2600	stella2014	a26,bin
+a52	Atari 5200	Consoles	Full speed	Atari - 5200	a5200	a52,bin
+a78	Atari 7800	Consoles	Full speed	Atari - 7800	prosystem	a78,bin
+chf	Channel F	Consoles	Full speed	Fairchild - Channel F	freechaf	chf,bin
+o2	Odyssey² / Videopac	Consoles	Full speed	Magnavox - Odyssey2	o2em	bin
+intv	Intellivision	Consoles	Full speed	Mattel - Intellivision	freeintv	int,bin,rom
+coleco	ColecoVision	Consoles	Full speed	Coleco - ColecoVision	gearcoleco	col,rom
+vectrex	Vectrex	Consoles	Full speed	GCE - Vectrex	vecx	vec,bin
+nes	NES	Consoles	Full speed	Nintendo - Nintendo Entertainment System	fceumm	nes,unf,unif
+fds	Famicom Disk System	Consoles	Full speed	Nintendo - Family Computer Disk System	fceumm	fds
+sg1000	SG-1000	Consoles	Full speed	Sega - SG-1000	genesis_plus_gx	sg
+sms	Master System	Consoles	Full speed	Sega - Master System - Mark III	genesis_plus_gx	sms
+pce	PC Engine	Consoles	Full speed	NEC - PC Engine - TurboGrafx 16	mednafen_pce_fast	pce
+pcecd	PC Engine CD	Consoles	Full speed	NEC - PC Engine CD - TurboGrafx-CD	mednafen_pce_fast	cue,chd,ccd
+sgx	SuperGrafx	Consoles	Full speed	NEC - PC Engine SuperGrafx	mednafen_supergrafx	sgx
+md	Mega Drive / Genesis	Consoles	Full speed	Sega - Mega Drive - Genesis	genesis_plus_gx	md,gen,smd,bin
+segacd	Mega-CD / Sega CD	Consoles	Full speed	Sega - Mega-CD - Sega CD	genesis_plus_gx	cue,chd,iso
+32x	32X	Consoles	Full speed	Sega - 32X	picodrive	32x
+pico	Sega Pico	Consoles	Full speed	Sega - PICO	picodrive	md,bin
+snes	SNES	Consoles	Full speed	Nintendo - Super Nintendo Entertainment System	snes9x	sfc,smc
+satellaview	Satellaview	Consoles	Full speed	Nintendo - Satellaview	snes9x	bs
+sufami	Sufami Turbo	Consoles	Full speed	Nintendo - Sufami Turbo	snes9x	st
+neocd	Neo Geo CD	Consoles	Mostly full speed	SNK - Neo Geo CD	neocd	cue,chd
+psx	PlayStation	Consoles	Mostly full speed	Sony - PlayStation	pcsx_rearmed	cue,chd,pbp,m3u
+jaguar	Atari Jaguar	Consoles	Some games	Atari - Jaguar	virtualjaguar	j64,jag
+n64	Nintendo 64	Consoles	Some games	Nintendo - Nintendo 64	mupen64plus_next	n64,z64,v64
+arcade	Arcade	Arcade	Full speed	FBNeo - Arcade Games	fbneo	zip,7z
+neogeo	Neo Geo	Arcade	Full speed	SNK - Neo Geo	fbneo	zip,7z
+msx	MSX	Computers	Full speed	Microsoft - MSX	bluemsx	rom,mx1,mx2,dsk,cas
+msx2	MSX2	Computers	Full speed	Microsoft - MSX2	bluemsx	rom,mx2,dsk
+svi	Spectravideo	Computers	Full speed	Spectravideo - SVI-318 - SVI-328	bluemsx	rom,cas
+zx81	ZX81	Computers	Full speed	Sinclair - ZX 81	81	p,tzx
+zx	ZX Spectrum	Computers	Full speed	Sinclair - ZX Spectrum	fuse	tzx,tap,z80,sna
+cpc	Amstrad CPC	Computers	Full speed	Amstrad - CPC	cap32	dsk,sna,cdt
+vic20	VIC-20	Computers	Full speed	Commodore - VIC-20	vice_xvic	prg,d64,crt,tap
+c64	Commodore 64	Computers	Full speed	Commodore - 64	vice_x64	d64,t64,prg,crt,tap
+atari800	Atari 8-bit	Computers	Full speed	Atari - 8-bit Family	atari800	atr,xex,xfd,cas
+atarist	Atari ST	Computers	Full speed	Atari - ST	hatari	st,msa,stx
+amiga	Amiga	Computers	Mostly full speed	Commodore - Amiga	puae	adf,hdf,lha
+thomson	Thomson MO/TO	Computers	Full speed	Thomson - MOTO	theodore	fd,sap,k7,m5,m7
+ep128	Enterprise 128	Computers	Full speed	Enterprise - 128	ep128emu	img,dsk,tap
+bk	Elektronika BK	Computers	Full speed	Elektronika - BK-0010_BK-0011	bk	bin
+p2000t	Philips P2000T	Computers	Full speed	Philips - P2000T	p2000t	cas
+x1	Sharp X1	Computers	Full speed	Sharp - X1	x1	dx1,2d,2hd,tfd
+pc88	PC-88	Computers	Full speed	NEC - PC-88	quasi88	d88,t88
+pc98	PC-98	Computers	Mostly full speed	NEC - PC-98	np2kai	d98,fdi,hdi
+x68000	X68000	Computers	Mostly full speed	Sharp - X68000	px68k	dim,xdf,hdf
+dos	DOS PC	Computers	Full speed	DOS	dosbox_pure	zip,exe,com,bat
+scummvm	ScummVM	Computers	Full speed	ScummVM	scummvm	scummvm
+pico8	PICO-8	Fantasy consoles	Full speed	PICO-8	fake08	p8,png
+tic80	TIC-80	Fantasy consoles	Full speed	TIC-80	tic80	tic
+wasm4	WASM-4	Fantasy consoles	Full speed	WASM-4	wasm4	wasm
+lowres	LowRes NX	Fantasy consoles	Full speed	LowRes NX	lowresnx	nx
+arduboy	Arduboy	Fantasy consoles	Full speed	Arduboy Inc - Arduboy	arduous	hex
+chip8	CHIP-8	Fantasy consoles	Full speed	CHIP-8	jaxe	ch8
+uzebox	Uzebox	Fantasy consoles	Full speed	Uzebox	uzem	uze
+lutro	Lutro	Fantasy consoles	Full speed	Lutro	lutro	lutro
+doom	DOOM	Game ports	Full speed	DOOM	prboom	wad
+quake	Quake	Game ports	Mostly full speed	Quake	tyrquake	pak
+wolf3d	Wolfenstein 3D	Game ports	Full speed	Wolfenstein 3D	ecwolf	wl6,wl1,sod
+cavestory	Cave Story	Game ports	Full speed	Cave Story	nxengine	exe
+cannonball	Cannonball (OutRun)	Game ports	Full speed	Cannonball	cannonball	88
+xrick	Rick Dangerous	Game ports	Full speed	Rick Dangerous	xrick	zip
+flashback	Flashback	Game ports	Full speed	Flashback	reminiscence	map,aba
+tombraider	Tomb Raider	Game ports	Some games	Tomb Raider	openlara	phd,psx
+mrboom	Mr. Boom	Game ports	Full speed	MrBoom	mrboom	-
+dinothawr	Dinothawr	Game ports	Full speed	Dinothawr	dinothawr	game
+2048	2048	Game ports	Full speed	2048	2048	-
+gong	Gong	Game ports	Full speed	Gong	gong	-

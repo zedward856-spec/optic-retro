@@ -1,0 +1,57 @@
+#!/bin/bash
+# optic-retro-run: start Optic Retro on the CardputerZero's panel (or on a TV when HDMI is plugged in).
+# The panel (SPI) can't draw with the GPU itself, so the app runs inside cage, a one-window Wayland
+# compositor that renders with VC4 and shows the result on the panel. Games (RetroArch) open on top
+# of the app in the same cage and the app comes back when they end.
+set -u
+LIB=/usr/lib/optic-retro
+[ -f "$LIB/optic-retro.py" ] || LIB="$(dirname "$(readlink -f "$0")")"
+export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
+export LIBSEAT_BACKEND=noop WLR_NO_HARDWARE_CURSORS=1
+# cage must drive the panel itself: with a desktop (labwc) around, an inherited WAYLAND_DISPLAY or
+# DISPLAY would make it open as an invisible window inside that desktop instead
+unset WAYLAND_DISPLAY DISPLAY
+# card numbers change with module load order: find the devices by name (wlroots wants the real path)
+PANEL=$(readlink -f /dev/dri/by-path/platform-3f204000.spi-cs-0-card)
+GPU=$(readlink -f /dev/dri/by-path/platform-soc:gpu-card)
+export WLR_RENDER_DRM_DEVICE=$(readlink -f /dev/dri/by-path/platform-soc:gpu-render)
+export WLR_DRM_DEVICES=$PANEL
+HDMI=0
+for s in /sys/class/drm/card*-HDMI-A-*/status; do
+    [ "$(cat "$s" 2>/dev/null)" = connected ] && HDMI=1
+done
+[ $HDMI = 1 ] && [ "${OPTIC_RETRO_PANEL:-0}" != 1 ] && export WLR_DRM_DEVICES=$GPU
+[ -d /usr/lib/optic-ports/cursor ] && export XCURSOR_PATH=/usr/lib/optic-ports/cursor XCURSOR_THEME=default
+export SDL_VIDEODRIVER=wayland SDL_VIDEO_WAYLAND_ALLOW_LIBDECOR=0
+CACHE="$HOME/.cache/optic-retro"
+mkdir -p "$CACHE"
+LOG="$CACHE/last.log"
+echo "== $(date) hdmi=$HDMI" > "$LOG"
+
+# a loading card on the panel while cage starts, and the launcher's screen put back at the end
+SAVED="$XDG_RUNTIME_DIR/optic-retro-launcher"
+cat /dev/fb_lcd > "$SAVED" 2>/dev/null
+CARD="$CACHE/card.png"
+if [ -x /usr/lib/optic-ports/optic-port-card.py ] && [ ! -s "${CARD%.png}.raw" ]; then
+    python3 /usr/lib/optic-ports/optic-port-card.py "Optic Retro" "$LIB/optic-retro.png" "$CARD" >> "$LOG" 2>&1
+fi
+[ $HDMI = 0 ] && cat "${CARD%.png}.raw" > /dev/fb_lcd 2>/dev/null
+
+# the keypad sits on udev seat1 (kept from the desktop), cage reads seat0: copy it over while we run
+K=
+[ -f "$LIB/optic-keys.py" ] && { python3 -I "$LIB/optic-keys.py" >> "$LOG" 2>&1 & K=$!; }
+trap 'kill -TERM $C 2>/dev/null' TERM INT HUP
+# the panel can still be held by the app before for a moment: cage then fails its first frame
+for attempt in 1 2 3; do
+    lines=$(wc -l < "$LOG")
+    cage -- python3 "$LIB/optic-retro.py" >> "$LOG" 2>&1 &
+    C=$!
+    while kill -0 $C 2>/dev/null; do wait $C; status=$?; done
+    tail -n +$((lines + 1)) "$LOG" | grep -q "Swapchain for output" || break
+    echo "== the panel was busy, trying again ($attempt)" >> "$LOG"
+    sleep 2
+done
+[ -n "$K" ] && kill $K 2>/dev/null
+[ -s "$SAVED" ] && cat "$SAVED" > /dev/fb_lcd 2>/dev/null
+rm -f "$SAVED"
+exit ${status:-0}

@@ -1,0 +1,71 @@
+# core	RetroPad button	the console's own name for it (from each emulator's input descriptors)
+gambatte	a	A
+gambatte	b	B
+gambatte	start	Start
+gambatte	select	Select
+gambatte	x	Turbo A
+gambatte	y	Turbo B
+gambatte	r2	Fast forward
+mgba	a	A
+mgba	b	B
+mgba	l	L
+mgba	r	R
+mgba	start	Start
+mgba	select	Select
+mgba	x	Turbo A
+mgba	y	Turbo B
+fceumm	a	A
+fceumm	b	B
+fceumm	start	Start
+fceumm	select	Select
+fceumm	x	Turbo A
+fceumm	y	Turbo B
+fceumm	l	Disk side (FDS)
+fceumm	r	Insert disk (FDS)
+fceumm	r2	Insert coin (Vs.)
+snes9x	a	A
+snes9x	b	B
+snes9x	x	X
+snes9x	y	Y
+snes9x	l	L
+snes9x	r	R
+snes9x	start	Start
+snes9x	select	Select
+genesis_plus_gx	y	A
+genesis_plus_gx	b	B
+genesis_plus_gx	a	C
+genesis_plus_gx	l	X
+genesis_plus_gx	x	Y
+genesis_plus_gx	r	Z
+genesis_plus_gx	start	Start
+genesis_plus_gx	select	Mode
+picodrive	y	A
+picodrive	b	B
+picodrive	a	C
+picodrive	l	X
+picodrive	x	Y
+picodrive	r	Z
+picodrive	start	Start
+picodrive	select	Mode
+handy	a	A
+handy	b	B
+handy	l	Option 1
+handy	r	Option 2
+handy	start	Pause
+mednafen_ngp	b	A
+mednafen_ngp	a	B
+mednafen_ngp	start	Option
+mednafen_wswan	a	A
+mednafen_wswan	b	B
+mednafen_wswan	start	Start
+mednafen_wswan	select	Rotate
+pcsx_rearmed	b	Cross
+pcsx_rearmed	a	Circle
+pcsx_rearmed	y	Square
+pcsx_rearmed	x	Triangle
+pcsx_rearmed	l	L1
+pcsx_rearmed	r	R1
+pcsx_rearmed	l2	L2
+pcsx_rearmed	r2	R2
+pcsx_rearmed	start	Start
+pcsx_rearmed	select	Select

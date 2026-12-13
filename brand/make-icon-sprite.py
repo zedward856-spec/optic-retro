@@ -47,10 +47,9 @@ def frame(d, S, fw, c, col, ca, cb):
     d.line([(S-1-m+fw-1,S-1-m-c),(S-1-m-c,S-1-m+fw-1)], fill=cb, width=fw+1)
 
 def icon(S, v):
-    sp = SPRITES[v]; im = Image.new("RGB", (S, S), BG); d = ImageDraw.Draw(im)
-    fw = max(2, S//50); c = S*12//100
-    frame(d, S, fw, c, YEL, RED, BLUE)
-    p = S*72//100//16; w = 16*p
+    # just the sprite on a transparent background, no frame (user: "no border")
+    sp = SPRITES[v]; im = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    p = S*92//100//16; w = 16*p
     x0 = (S-w)//2 + p//2; y0 = (S-w)//2 - p//2
     for r, row in enumerate(sp["px"]):
         for k, ch in enumerate(row):

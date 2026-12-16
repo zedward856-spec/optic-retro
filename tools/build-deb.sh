@@ -49,7 +49,7 @@ cat > "$P/DEBIAN/control" <<CTL
 Package: optic-retro
 Version: $VERSION
 Architecture: arm64
-Maintainer: Zedward <273751795+zedward856-spec@users.noreply.github.com>
+Maintainer: Zedward <273751795+sl01220@users.noreply.github.com>
 Depends: cage, python3, python3-sdl2, libsdl2-2.0-0, libsdl2-image-2.0-0, libsdl2-ttf-2.0-0, libasound2t64 | libasound2, libudev1, libegl1, libgles2, libwayland-client0, libwayland-egl1, libxkbcommon0
 Installed-Size: $SIZE
 Section: games

@@ -4,7 +4,7 @@ Retro consoles, handhelds and home computers on the **M5Stack CardputerZero** (a
 
 ## How it works
 
-- The app (`app/optic-retro.py`) is the menu. Games run in RetroArch, which isn't part of the package: RetroArch and each console's emulator core are downloaded on first use from [optic-retro-engine](https://github.com/zedward856-spec/optic-retro-engine), where their sources and licences are listed.
+- The app (`app/optic-retro.py`) is the menu. Games run in RetroArch, which isn't part of the package: RetroArch and each console's emulator core are downloaded on first use from [optic-retro-engine](https://github.com/sl01220/optic-retro-engine), where their sources and licences are listed.
 - Each console's first row is **Get games**: free homebrew downloaded from the internet. Your own games go in `~/roms/<console>/`.
 - `app/src/optic-pad.c` turns the keyboard into a gamepad for RetroArch (uinput); `app/optic-keys.py` passes the keypad through to the game.
 

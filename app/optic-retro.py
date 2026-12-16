@@ -49,7 +49,7 @@ BIN, CORES, COVERS = os.path.join(SHARE, "bin"), os.path.join(SHARE, "cores"), o
 STATE_FILE = os.path.join(SHARE, "state.json")
 # where the engine (RetroArch + emulators) and the free-games list come from
 BASE = os.environ.get("OPTIC_RETRO_BASE",
-                      "https://github.com/zedward856-spec/optic-retro-engine/releases/latest/download/").rstrip("/") + "/"
+                      "https://github.com/sl01220/optic-retro-engine/releases/latest/download/").rstrip("/") + "/"
 THUMBS = "https://raw.githubusercontent.com/libretro-thumbnails/"
 UA = {"User-Agent": "optic-retro/" + VERSION}
 FONT = None   # Terminus Bold, set once DATA is known
